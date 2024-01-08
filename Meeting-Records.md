@@ -1,5 +1,5 @@
 # January 10, 2024
-Things to check:
+Things to cover:
 - [ ] Bibliography demo
 - [ ] Analysis and TRs demo
 - [ ] Explain admin updates (film headings are a bit different since the structure has changed slightly so each of the VRs and PMs are more independent) and demo
@@ -9,7 +9,7 @@ Things to check:
 
 # December 12, 2023
 First significant check-in following project start.
-Things to check:
+Things to cover:
 - [x] access to sites?
   - [x] feedback on UX
 - [x] `Copy` model for technical section?
