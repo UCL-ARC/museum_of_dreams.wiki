@@ -3,6 +3,8 @@ Things to check:
 - [ ] Bibliography demo
 - [ ] Analysis and TRs demo
 - [ ] Explain admin updates (film headings are a bit different since the structure has changed slightly so each of the VRs and PMs are more independent) and demo
+- [ ] Maria's expectations for the next TI
+  - [ ] What should I work on next?
 
 
 # December 12, 2023
