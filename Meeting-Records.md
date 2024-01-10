@@ -6,6 +6,13 @@ Things to cover:
 - Maria's expectations for the next TI
   - What should I work on next?
 
+## Outcomes:
+- A few bugs to fix - might be due to HTTPS since requests are failing from s3 and ckeditor
+- help docs
+- look into annotation software provided by Aylin
+- include style help for citations
+
+
 
 # December 12, 2023
 First significant check-in following project start.
