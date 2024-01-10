@@ -1,19 +1,19 @@
 # January 10, 2024
 Things to cover:
-- [ ] Bibliography demo
-- [ ] Analysis and TRs demo
-- [ ] Explain admin updates (film headings are a bit different since the structure has changed slightly so each of the VRs and PMs are more independent) and demo
-- [ ] Maria's expectations for the next TI
-  - [ ] What should I work on next?
+- Bibliography demo
+- Analysis and TRs demo
+- Explain admin updates (film headings are a bit different since the structure has changed slightly so each of the VRs and PMs are more independent) and demo
+- Maria's expectations for the next TI
+  - What should I work on next?
 
 
 # December 12, 2023
 First significant check-in following project start.
 Things to cover:
-- [x] access to sites?
-  - [x] feedback on UX
-- [x] `Copy` model for technical section?
-- [x] preferences on domain name
+-  access to sites?
+  -  feedback on UX
+-  `Copy` model for technical section?
+-  preferences on domain name
 
 
 # November 20, 2023
