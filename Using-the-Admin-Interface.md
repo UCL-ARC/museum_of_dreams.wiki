@@ -31,6 +31,6 @@ You should add bibliography items through the bibliography item creation page an
 ## Film list view
 The film list view has more information than the others, offering temporary images (used for reference), videos (which will display the first video only) and comments - these are internal comments between researchers and can include images. The images added will display in the same size as they are added. This can be adjusted by double clicking on the image in the editor.
 
-If you would like the list views for any of the models updated to display different fields for that model, please contact @acholyn.
+If you would like the list views for any of the models updated to display different fields for that model, please contact [Amanda](mailto:a.ho-lyn@ucl.ac.uk).
 
 
