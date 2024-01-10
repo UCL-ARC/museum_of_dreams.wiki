@@ -5,11 +5,13 @@ The page that you likely clicked the link to this document from was the home pag
 
 The large section named `models` is what you'll likely be interacting with most. These have been split into different sections to make it easier to identify and navigate which items you want to view or create. You can create an instance of any of these using the small `+` on the right hand side of the row for each model, or from the page listing all the instances of that model type - accessed by clicking the name of the model.
 
-The models that are not under `Main models` you will likely only want to view to edit, as you can create them from within a film creation form.
+The models that are **not** under `Main models` you will likely only want to view to edit, as you can create them from within a film creation form.
 
 *It is important to note that you must create `bibliography items` from their creation form.*
 
 <img width="1322" alt="image" src="https://github.com/UCL-ARC/museum_of_dreams/assets/72266023/7f6bafe8-003f-4531-b5d9-b13c3723eb89">
+
+
 
 ## Creating Instances
 To create a new instance for a model, click on the small `+` to the right of its name, or click on its name to view a table of all the instances for that model in the database and you should see a button on the right prompting you to add a new instance. Both these methods will open an instance creation form.
@@ -18,7 +20,7 @@ The fields should be fairly self explanatory but there is help text provided wit
 
 Headings in blue are collapsible and can be clicked to show/hide the section at your convenience. 
 
-In the film creation form, you'll see headings for models that were on the home page under Visual Resources (VR) and Print Materials (PM), these can be created here, directly. You will also see headings for Analysis-film-relationships and Teachingresources-film-relationships. These simply mean that you can create new analyses and teaching resources instances through the film and they will be linked, just like the VR and PM ones. The difference in name is due to slightly different relations to the film - VR and PM instances should only be associated specifically with the film, whereas analyses and teaching resources may be associated with a number of different films, as well as each other.
+In the film creation form, you'll see headings for models that were on the home page under Visual Resources (VR) and Print Materials (PM), these can be created here, directly. You will also see headings for `Analysis-film-relationships` and `Teachingresources-film-relationships`. These simply mean that you can create new analyses and teaching resources instances through the film and they will be linked, just like the VR and PM ones. The difference in name is due to slightly different relations to the film - VR and PM instances should only be associated specifically with the film, whereas analyses and teaching resources may be associated with a number of different films, as well as each other.
 
 You can select the relevant analyses or teaching resources from the dropdown, or create a new one with the `+` button next to the dropdown. This should open a new window with the relevant creation form. Upon saving, the original film creation form should automatically select the instance you just created to link to the film. You can view or edit these from their respective list pages.
 
