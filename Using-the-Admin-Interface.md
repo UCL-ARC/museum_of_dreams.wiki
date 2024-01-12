@@ -9,8 +9,7 @@ The models that are **not** under `Main models` you will likely only want to vie
 
 *It is important to note that you must create `bibliography items` from their creation form.*
 
-<img width="1322" alt="image" src="https://github.com/UCL-ARC/museum_of_dreams/assets/72266023/7f6bafe8-003f-4531-b5d9-b13c3723eb89">
-
+<img width="1000" alt="image" src="https://github.com/UCL-ARC/museum_of_dreams/assets/72266023/7cc436aa-e1f2-4cf7-bad6-437b1fd5dbd5">
 
 
 ## Creating Instances
