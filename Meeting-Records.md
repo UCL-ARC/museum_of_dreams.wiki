@@ -1,3 +1,17 @@
+# March 25, 2024
+Things to cover:
+- what should be presented in the demo - just admin side?
+- check colour scheme ideas and request more readable font for title
+- what work would be requested in the next TI?
+- will there be cases where there's no video uploaded or linked to?
+- review recent requests:
+  - previews
+  - emailing after updating
+  - no public content
+
+## Outcomes:
+
+
 # January 10, 2024
 Things to cover:
 - Bibliography demo
