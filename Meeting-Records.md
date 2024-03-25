@@ -1,5 +1,6 @@
 # March 25, 2024
 Things to cover:
+- check in with service and usage of prod - any issues?
 - what should be presented in the demo - just admin side?
 - check colour scheme ideas and request more readable font for title
 - what work would be requested in the next TI?
