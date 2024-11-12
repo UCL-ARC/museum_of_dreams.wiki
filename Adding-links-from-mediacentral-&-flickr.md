@@ -16,7 +16,7 @@
 - View the image and click the share button 
 <img width="51" alt="image" src="https://github.com/UCL-ARC/museum_of_dreams/assets/72266023/582cbd45-6761-4f91-87da-feafdd23ba70">
 
-- select "BBCode" and you should see `[img]` followed by a url, it should end in `.jpg` or similar, copy this url to your clipboard. You can also copy the whole embed code into a text editor to more easily access this url.
+- select "BBCode" and you should see `[img]` followed by a url, it should end in `.jpg` or similar, copy this url to your clipboard, **not** the short link in [url=...]. You can also copy the whole embed code into a text editor to more easily access this url.
 <img width="532" alt="image" src="https://github.com/UCL-ARC/museum_of_dreams/assets/72266023/9ae54fec-6e4a-42a6-805a-c195f88113d1">
 
 - paste this url into the admin. On save the preview should update
