@@ -23,5 +23,18 @@ Explore using the tiles below or the side menu.
 
 </tr>
 
+<tr>
+<td>
+  <a href="https://github.com/UCL-ARC/museum_of_dreams/wiki/Importing-From-Word">
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/7cf5a620-fa4b-40f1-8cd6-f8ee0d17d85d" />
+</a>
+</td>
+<td>
+  <a href="https://github.com/UCL-ARC/museum_of_dreams/wiki/Adding-Images">
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/4102348a-f848-415e-a7b3-c480323b2152" />  </a>
+</td>
+
+
+</tr>
 
 </table>
