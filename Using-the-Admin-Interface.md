@@ -29,6 +29,11 @@ Bibliographies are currently available for films (based on the 'Notes on Prints'
 
 You should add bibliography items through the bibliography item creation page and provide a short citation and full citation in the recommended style. To use them, in the mentioned fields for each model above, simply type `@` and a list should appear with the bibliography items. This will show all of them, but if you continue typing it will search through the *full citation* of each bibliography item for relevant matches. Click the one you want from the list and the short citation should be inserted into the editor. Upon saving your film/analysis/teaching resources, you should see that the bibliography has updated to display the full citations (non formatted/styled) of those you've mentioned.
 
+## Importing a list of bibliographies from html table
+The "Import from .html" button in the bibliography admin view accepts a html file and reads in the html table. The first <tr> section in the table should be the heading, and Each <tr> sections should have two <td> tags, in the order of short citation and full citation.
+
+Alternatively, you could structure this table in Excel file, and convert the file with a 3rd party tool to a html table.
+
 ## Film list view
 The film list view has more information than the others, offering temporary images (used for reference), videos (which will display the first video only) and comments - these are internal comments between researchers and can include images. The images added will display in the same size as they are added. This can be adjusted by double clicking on the image in the editor.
 
