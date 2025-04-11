@@ -1,3 +1,17 @@
+# April 14, 2025
+Things to cover:
+- potential new tag fields on Analysis & TR: general tags? names? 
+  - are these meant to be related to those already mentioned on films? Could we just access them through the related film/s or will they be separate from those?
+  - should these exist as their own entities? i.e. are you likely to add descriptions to studios, producers, actors etc?
+- "three titles"?
+- are we happy with the tag types of topics, genre and keyword or do these need more consideration?
+- any issues with footnotes or bulk bib?
+
+
+## Outcomes:
+
+
+
 # March 25, 2024
 Things to cover:
 - check in with service and usage of prod - any issues?
