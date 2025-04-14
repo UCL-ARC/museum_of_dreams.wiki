@@ -9,6 +9,10 @@ Things to cover:
 
 
 ## Outcomes:
+- could be done by setting up searches rather than pages specifically for these
+- add a Names index
+- add search + filters
+- remove topics and add keywords to films
 
 
 
