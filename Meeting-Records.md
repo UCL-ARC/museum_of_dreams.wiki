@@ -1,3 +1,9 @@
+# June 5, 2025
+Things to cover:
+- Introducing Shiying
+- Going over updates - Shiying to explain
+
+
 # April 14, 2025
 Things to cover:
 - potential new tag fields on Analysis & TR: general tags? names? 
