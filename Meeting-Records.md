@@ -1,3 +1,8 @@
+# July 24, 2025
+Things to cover:
+- Clarification on https://github.com/UCL-ARC/museum_of_dreams/issues/221 : is there the case where we'd link to BFI things?
+
+
 # June 5, 2025
 Things to cover:
 - Introducing Shiying
