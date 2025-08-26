@@ -1,5 +1,8 @@
 You can add images into text editors or directly as files
 
+> [!NOTE]
+> Try to avoid images within tables - this might cause the layout of your article to misrender on the website.
+
 # In Text Editors
 If you'd like to add an image within a text editor, you can either upload an image from your computer or select one from the S3 bucket.
 
