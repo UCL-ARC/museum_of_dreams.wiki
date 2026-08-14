@@ -34,6 +34,11 @@ Explore using the tiles below or the side menu.
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/4102348a-f848-415e-a7b3-c480323b2152" />  </a>
 </td>
 
+<td>
+  <a href="https://github.com/UCL-ARC/museum_of_dreams/wiki/Google-Calendar-Integration">
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/0006e1e4-5ebc-45da-9ee5-2d4bf18632b8" />
+</a>
+</td>
 
 </tr>
 
