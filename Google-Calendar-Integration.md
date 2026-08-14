@@ -1,0 +1,3 @@
+The link for the Google Calendar integration can be edited from the admin interface. This replaces the `src` portion of the embed link so should only be the URL and not include the `iframe` tag or `style` attributes, etc.
+
+eg: `https://calendar.google.com/calendar/embed?height=600&wkst=1&ctz=Europe%2FLondon&showPrint=0&showTitle=0&showTabs=0&showCalendars=0&mode=AGENDA&src=OWJiMGVlMjJjZmUzYjk2ZjEzN2ZhNTc0YjBhMWQ4ZDU4MjBmYjQ4NjUyZjNmZDZkMWZjNGRlYjQ0OWM0MGY1ZEBncm91cC5jYWxlbmRhci5nb29nbGUuY29t&color=%230b8043%22`
